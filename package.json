@@ -1,0 +1,31 @@
+{
+  "name": "boom-island",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "start": "vite",
+    "build": "tsc --noEmit && vite build",
+    "standalone": "tsc --noEmit && node scripts/standalone.mjs",
+    "test": "vitest run",
+    "test:browser": "npm run standalone && node scripts/playthrough.mjs",
+    "format": "prettier --write src tests scripts package.json tsconfig.json index.html",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "react": "19.1.1",
+    "react-dom": "19.1.1",
+    "three": "0.171.0"
+  },
+  "devDependencies": {
+    "@types/react": "19.1.9",
+    "@types/react-dom": "19.1.7",
+    "@types/three": "0.171.0",
+    "playwright": "1.61.1",
+    "prettier": "3.8.3",
+    "typescript": "5.9.3",
+    "vite": "7.3.1",
+    "vitest": "4.0.18"
+  }
+}

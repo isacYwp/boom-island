@@ -1,0 +1,78 @@
+.debug {
+  position: absolute;
+  z-index: 5;
+  top: min(24vh, 10vw);
+  left: 2%;
+  background: linear-gradient(155deg, #205468f7, #0e2f44fa);
+  width: min(350px, 65vw);
+  border: 2px solid var(--brass);
+  border-radius: 16px;
+  box-shadow: var(--piping);
+  padding: 14px;
+  color: #fff6d9;
+  accent-color: #ffba45;
+  font-variant-numeric: tabular-nums;
+  font-size: 13px;
+  max-height: 73%;
+  overflow: auto;
+  font-weight: 500;
+}
+.debug > b {
+  display: block;
+  border-bottom: 1px dashed #fff4b673;
+  padding: 3px 0 9px;
+  font-size: 1.08em;
+  color: var(--gold);
+}
+.debug > button {
+  float: right;
+  border-radius: 50%;
+  background: var(--aqua);
+  border: 1px solid var(--gold);
+  width: 1.9em;
+  aspect-ratio: 1;
+}
+.debug > label {
+  display: grid;
+  align-items: center;
+  grid-template-columns: 22% 55% 18%;
+  gap: 5px;
+  margin-top: 8px;
+}
+.debug > div {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 12px;
+}
+.debug > div button {
+  background: var(--ivory);
+  color: var(--ink);
+  font-weight: 700;
+  border: 1px solid var(--brass);
+  box-shadow: 0 2px #986035;
+  padding: 6px 8px;
+  border-radius: 7px;
+}
+@media (max-height: 560px) {
+  .debug {
+    top: 0.8em;
+    left: 0.8em;
+    width: min(430px, 68vw);
+    max-height: calc(100% - 1.6em);
+    padding: 10px;
+    font-size: 12px;
+  }
+  .debug > label {
+    margin-top: 4px;
+  }
+  .debug > div {
+    margin-top: 8px;
+  }
+  .debug > div label {
+    display: inline-flex;
+    align-items: center;
+    min-height: 22px;
+  }
+}
